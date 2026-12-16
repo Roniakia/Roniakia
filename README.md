@@ -1,10 +1,7 @@
 <!-- PROJECT-GALLERY:START -->
 
-[![Fleet Stats — Your models. One fleet. A native OpenCode Desktop usage dashboard, illustrated with simulated data.](assets/projects/opencode-fleet-stats.png)](https://github.com/Roniakia/opencode-fleet-stats)
+[![Fleet Stats for OpenCode Desktop — Know your usage. Plan your work. Compare model usage across local and remote servers.](assets/projects/opencode-fleet-stats.png)](https://roniakia.github.io/opencode-fleet-stats/)
 
-**[opencode-fleet-stats](https://github.com/Roniakia/opencode-fleet-stats)**  
-Tokens, speed, runtime and context usage across local and remote OpenCode servers.
-
-<sub>OpenCode Desktop plugin · SolidJS · TypeScript · MIT · Preview uses simulated data only.</sub>
+[Live demo](https://roniakia.github.io/opencode-fleet-stats/) · [Source code](https://github.com/Roniakia/opencode-fleet-stats) · [Install](https://roniakia.github.io/opencode-fleet-stats/#setup)
 
 <!-- PROJECT-GALLERY:END -->
